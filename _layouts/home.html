@@ -1,0 +1,15 @@
+---
+layout: default
+---
+{% for post in site.posts %}
+<div class="post-item">
+  <h2><a href="{{ post.url }}">{{ post.title }}</a></h2>
+  {% if post.description %}<p class="excerpt">{{ post.description }}</p>{% endif %}
+  <div class="meta">
+    {{ post.date | date: "%Y.%m.%d" }}
+    {% if post.categories.size > 0 %} ·
+      <a href="/archive.html">{{ post.categories | join: ", " }}</a>
+    {% endif %}
+  </div>
+</div>
+{% endfor %}
