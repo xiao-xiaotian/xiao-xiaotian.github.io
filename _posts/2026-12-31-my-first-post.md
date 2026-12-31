@@ -1,10 +1,7 @@
+
 ---
 layout: post
 title: "我的第一篇文章"
+description: "这里写一句话摘要。"
+categories: 随笔
 ---
-
-这里是正文第一段，直接写文字。
-
-## 一个小标题
-
-**加粗**、列表、代码块都用 Markdown 语法。
