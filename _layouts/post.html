@@ -6,3 +6,18 @@ layout: default
   <div class="meta">{{ page.date | date: "%Y.%m.%d" }}{% if page.categories.size > 0 %} · {{ page.categories | join: ", " }}{% endif %}</div>
   <div class="content">{{ content }}</div>
 </article>
+
+<!-- 上一篇 / 下一篇 -->
+<nav class="prev-next">
+  {% if page.previous %}
+  <a class="prev" href="{{ page.previous.url }}">
+    <span class="pn-label">← 上一篇</span><br>{{ page.previous.title }}
+  </a>
+  {% else %}<span></span>{% endif %}
+
+  {% if page.next %}
+  <a class="next" href="{{ page.next.url }}">
+    <span class="pn-label">下一篇 →</span><br>{{ page.next.title }}
+  </a>
+  {% endif %}
+</nav>
